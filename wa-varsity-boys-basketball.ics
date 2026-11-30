@@ -1,0 +1,568 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//wa-basketball-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:WA Varsity Boys Basketball
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:wa-bbv-20261121-albany-academy@wa-basketball-calendar
+DTSTAMP:20261130T153900Z
+DTSTART:20261121T160000Z
+DTEND:20261121T180000Z
+SUMMARY:L 56-88 | at Albany Academy
+LOCATION:Albany Academy\, 135 Academy Rd\, Albany\, NY 12208
+DESCRIPTION:Final: L 56-88\nLeague game\nSource: worcesteracademy.org/baske
+ tball-varsity-boys
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Game starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wa-bbv-20261202-brimmer-may@wa-basketball-calendar
+DTSTAMP:20261130T153900Z
+DTSTART:20261202T223000Z
+DTEND:20261203T003000Z
+SUMMARY:at Brimmer & May
+LOCATION:Brimmer & May School\, 69 Middlesex Road\, Chestnut Hill\, MA 0246
+ 7
+DESCRIPTION:League game\nSource: worcesteracademy.org/basketball-varsity-bo
+ ys
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Game starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wa-bbv-20261205-south-kent-school@wa-basketball-calendar
+DTSTAMP:20261130T153900Z
+DTSTART:20261205T200000Z
+DTEND:20261205T220000Z
+SUMMARY:at South Kent School
+LOCATION:South Kent School\, 40 Bull's Bridge Road\, South Kent\, CT 06785
+DESCRIPTION:Source: worcesteracademy.org/basketball-varsity-boys
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Game starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wa-bbv-20261206-albany-academy@wa-basketball-calendar
+DTSTAMP:20261130T153900Z
+DTSTART:20261206T153000Z
+DTEND:20261206T173000Z
+SUMMARY:at Albany Academy
+LOCATION:Dana Barros Basketball Club\, Stoughton\, MA 02072
+DESCRIPTION:Zero Gravity Prep Classic. League game. Venue per school page\;
+  confirm before going.\nSource: worcesteracademy.org/basketball-varsity-bo
+ ys
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Game starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wa-bbv-20261209-new-hampton-school@wa-basketball-calendar
+DTSTAMP:20261130T153900Z
+DTSTART:20261209T210000Z
+DTEND:20261209T230000Z
+SUMMARY:🏠 HOME vs. New Hampton School
+LOCATION:Capozzoli Athletic Center (Blackburn Court)\, Worcester Academy\, 
+ 81 Providence St\, Worcester\, MA 01604
+DESCRIPTION:HOME GAME\nSource: worcesteracademy.org/basketball-varsity-boys
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Game starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wa-bbv-20261212-winchendon-school@wa-basketball-calendar
+DTSTAMP:20261130T153900Z
+DTSTART:20261212T193000Z
+DTEND:20261212T213000Z
+SUMMARY:🏠 HOME vs. Winchendon School
+LOCATION:Capozzoli Athletic Center (Blackburn Court)\, Worcester Academy\, 
+ 81 Providence St\, Worcester\, MA 01604
+DESCRIPTION:HOME GAME\nThomas Blackburn Holiday Tournament. League game.\nS
+ ource: worcesteracademy.org/basketball-varsity-boys
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Game starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wa-bbv-20261213-kimball-union-tilton-school@wa-basketball-calendar
+DTSTAMP:20261130T153900Z
+DTSTART:20261213T180000Z
+DTEND:20261213T200000Z
+SUMMARY:🏠 HOME vs. Kimball Union / Tilton School
+LOCATION:Capozzoli Athletic Center (Blackburn Court)\, Worcester Academy\, 
+ 81 Providence St\, Worcester\, MA 01604
+DESCRIPTION:HOME GAME\nThomas Blackburn Holiday Tournament. School page lis
+ ts a 1pm/4pm doubleheader with Kimball Union and Tilton School\; Worcester
+  Academy's exact slot is not specified.\nSource: worcesteracademy.org/bask
+ etball-varsity-boys
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Game starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wa-bbv-20261216-lawrence-academy@wa-basketball-calendar
+DTSTAMP:20261130T153900Z
+DTSTART:20261216T213000Z
+DTEND:20261216T233000Z
+SUMMARY:at Lawrence Academy
+LOCATION:Lawrence Academy\, 26 Powderhouse Road\, Groton\, MA 01450
+DESCRIPTION:League game\nSource: worcesteracademy.org/basketball-varsity-bo
+ ys
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Game starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wa-bbv-20261218-st-thomas-more-school@wa-basketball-calendar
+DTSTAMP:20261130T153900Z
+DTSTART:20261218T180000Z
+DTEND:20261218T200000Z
+SUMMARY:🏠 HOME vs. St. Thomas More School
+LOCATION:Capozzoli Athletic Center (Blackburn Court)\, Worcester Academy\, 
+ 81 Providence St\, Worcester\, MA 01604
+DESCRIPTION:HOME GAME\nSource: worcesteracademy.org/basketball-varsity-boys
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Game starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wa-bbv-20261219-lake-forest-academy@wa-basketball-calendar
+DTSTAMP:20261130T153900Z
+DTSTART:20261219T161500Z
+DTEND:20261219T181500Z
+SUMMARY:at Lake Forest Academy
+LOCATION:University of St. Joseph\, 1678 Asylum Ave\, West Hartford\, CT 06
+ 117
+DESCRIPTION:Basketbull HoopsFest\nSource: worcesteracademy.org/basketball-v
+ arsity-boys
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Game starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wa-bbv-20270108-dexter-southfield-school@wa-basketball-calendar
+DTSTAMP:20261130T153900Z
+DTSTART:20270108T213000Z
+DTEND:20270108T233000Z
+SUMMARY:🏠 HOME vs. Dexter Southfield School
+LOCATION:Capozzoli Athletic Center (Blackburn Court)\, Worcester Academy\, 
+ 81 Providence St\, Worcester\, MA 01604
+DESCRIPTION:HOME GAME\nSource: worcesteracademy.org/basketball-varsity-boys
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Game starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wa-bbv-20270113-phillips-academy-andover@wa-basketball-calendar
+DTSTAMP:20261130T153900Z
+DTSTART:20270113T200000Z
+DTEND:20270113T220000Z
+SUMMARY:at Phillips Academy Andover
+LOCATION:Phillips Academy\, 180 Main St\, Andover\, MA 01810
+DESCRIPTION:Source: worcesteracademy.org/basketball-varsity-boys
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Game starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wa-bbv-20270115-kimball-union@wa-basketball-calendar
+DTSTAMP:20261130T153900Z
+DTSTART:20270115T223000Z
+DTEND:20270116T003000Z
+SUMMARY:at Kimball Union
+LOCATION:Kimball Union Academy\, 64 Main St\, Meriden\, NH 03770
+DESCRIPTION:League game\nSource: worcesteracademy.org/basketball-varsity-bo
+ ys
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Game starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wa-bbv-20270117-blair-academy-blairstown-nj@wa-basketball-calendar
+DTSTAMP:20261130T153900Z
+DTSTART:20270117T190000Z
+DTEND:20270117T210000Z
+SUMMARY:at Blair Academy (Blairstown\, NJ)
+LOCATION:MassMutual Center\, 1277 Main St\, Springfield\, MA 01103
+DESCRIPTION:HoopHall Prep Classic. School page lists the venue as 'AIC' wit
+ h the note 'Mass Mutual Center\, 1277 Main St.\, Springfield\, MA'\; confi
+ rm the venue before going.\nSource: worcesteracademy.org/basketball-varsit
+ y-boys
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Game starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wa-bbv-20270120-wilbraham-monson-academy@wa-basketball-calendar
+DTSTAMP:20261130T153900Z
+DTSTART:20270120T194500Z
+DTEND:20270120T214500Z
+SUMMARY:🏠 HOME vs. Wilbraham & Monson Academy
+LOCATION:Capozzoli Athletic Center (Blackburn Court)\, Worcester Academy\, 
+ 81 Providence St\, Worcester\, MA 01604
+DESCRIPTION:HOME GAME\nLeague game\nSource: worcesteracademy.org/basketball
+ -varsity-boys
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Game starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wa-bbv-20270122-macduffie-school@wa-basketball-calendar
+DTSTAMP:20261130T153900Z
+DTSTART:20270122T230000Z
+DTEND:20270123T010000Z
+SUMMARY:at MacDuffie School
+LOCATION:MacDuffie School\, 66 School Street\, Granby\, MA 01033
+DESCRIPTION:League game\nSource: worcesteracademy.org/basketball-varsity-bo
+ ys
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Game starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wa-bbv-20270123-cheshire-academy@wa-basketball-calendar
+DTSTAMP:20261130T153900Z
+DTSTART:20270123T190000Z
+DTEND:20270123T210000Z
+SUMMARY:🏠 HOME vs. Cheshire Academy
+LOCATION:Capozzoli Athletic Center (Blackburn Court)\, Worcester Academy\, 
+ 81 Providence St\, Worcester\, MA 01604
+DESCRIPTION:HOME GAME\nLeague game\nSource: worcesteracademy.org/basketball
+ -varsity-boys
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Game starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wa-bbv-20270127-northfield-mount-hermon@wa-basketball-calendar
+DTSTAMP:20261130T153900Z
+DTSTART:20270127T210000Z
+DTEND:20270127T230000Z
+SUMMARY:🏠 HOME vs. Northfield Mount Hermon
+LOCATION:Capozzoli Athletic Center (Blackburn Court)\, Worcester Academy\, 
+ 81 Providence St\, Worcester\, MA 01604
+DESCRIPTION:HOME GAME\nLeague game\nSource: worcesteracademy.org/basketball
+ -varsity-boys
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Game starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wa-bbv-20270130-bridgton-academy@wa-basketball-calendar
+DTSTAMP:20261130T153900Z
+DTSTART:20270130T210000Z
+DTEND:20270130T230000Z
+SUMMARY:at Bridgton Academy
+LOCATION:Bridgton Academy\, North Bridgton\, ME 04057
+DESCRIPTION:Whit Lesure Winter Classic\nSource: worcesteracademy.org/basket
+ ball-varsity-boys
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Game starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wa-bbv-20270131-lee-academy-st-andrew-s-school@wa-basketball-calendar
+DTSTAMP:20261130T153900Z
+DTSTART:20270131T170000Z
+DTEND:20270131T190000Z
+SUMMARY:at Lee Academy / St Andrew's School
+LOCATION:Bridgton Academy\, North Bridgton\, ME 04057
+DESCRIPTION:Whit Lesure Winter Classic. School page lists a 12pm/2pm double
+ header and no venue\; location assumed to match the Jan 30 game. Confirm b
+ efore going.\nSource: worcesteracademy.org/basketball-varsity-boys
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Game starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wa-bbv-20270203-newman-school@wa-basketball-calendar
+DTSTAMP:20261130T153900Z
+DTSTART:20270203T223000Z
+DTEND:20270204T003000Z
+SUMMARY:🏠 HOME vs. Newman School
+LOCATION:Capozzoli Athletic Center (Blackburn Court)\, Worcester Academy\, 
+ 81 Providence St\, Worcester\, MA 01604
+DESCRIPTION:HOME GAME\nSource: worcesteracademy.org/basketball-varsity-boys
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Game starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wa-bbv-20270205-winchendon-school@wa-basketball-calendar
+DTSTAMP:20261130T153900Z
+DTSTART:20270205T230000Z
+DTEND:20270206T010000Z
+SUMMARY:at Winchendon School
+LOCATION:The Winchendon School\, 172 Ash St\, Winchendon\, MA 01475
+DESCRIPTION:League game\nSource: worcesteracademy.org/basketball-varsity-bo
+ ys
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Game starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wa-bbv-20270210-phillips-exeter-academy@wa-basketball-calendar
+DTSTAMP:20261130T153900Z
+DTSTART:20270210T220000Z
+DTEND:20270211T000000Z
+SUMMARY:🏠 HOME vs. Phillips Exeter Academy
+LOCATION:Capozzoli Athletic Center (Blackburn Court)\, Worcester Academy\, 
+ 81 Providence St\, Worcester\, MA 01604
+DESCRIPTION:HOME GAME\nSource: worcesteracademy.org/basketball-varsity-boys
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Game starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wa-bbv-20270212-macduffie-school@wa-basketball-calendar
+DTSTAMP:20261130T153900Z
+DTSTART:20270212T230000Z
+DTEND:20270213T010000Z
+SUMMARY:🏠 HOME vs. MacDuffie School
+LOCATION:Capozzoli Athletic Center (Blackburn Court)\, Worcester Academy\, 
+ 81 Providence St\, Worcester\, MA 01604
+DESCRIPTION:HOME GAME\nLeague game\nSource: worcesteracademy.org/basketball
+ -varsity-boys
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Game starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wa-bbv-20270213-wilbraham-monson-academy@wa-basketball-calendar
+DTSTAMP:20261130T153900Z
+DTSTART:20270213T210000Z
+DTEND:20270213T230000Z
+SUMMARY:at Wilbraham & Monson Academy
+LOCATION:Wilbraham & Monson Academy\, 419 Main Street\, Wilbraham\, MA 0109
+ 5
+DESCRIPTION:League game\nSource: worcesteracademy.org/basketball-varsity-bo
+ ys
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Game starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wa-bbv-20270217-st-andrew-s-school@wa-basketball-calendar
+DTSTAMP:20261130T153900Z
+DTSTART:20270217T223000Z
+DTEND:20270218T003000Z
+SUMMARY:at St Andrew's School
+LOCATION:St. Andrew's School\, 63 Federal Road\, Barrington\, RI 02806
+DESCRIPTION:League game\nSource: worcesteracademy.org/basketball-varsity-bo
+ ys
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Game starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wa-bbv-20270219-st-george-s-school@wa-basketball-calendar
+DTSTAMP:20261130T153900Z
+DTSTART:20270219T230000Z
+DTEND:20270220T010000Z
+SUMMARY:at St. George's School
+LOCATION:St. George's School\, Purgatory Road\, Middletown\, RI 02842
+DESCRIPTION:League game\nSource: worcesteracademy.org/basketball-varsity-bo
+ ys
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Game starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wa-bbv-20270224-cushing-academy@wa-basketball-calendar
+DTSTAMP:20261130T153900Z
+DTSTART:20270224T220000Z
+DTEND:20270225T000000Z
+SUMMARY:at Cushing Academy
+LOCATION:Cushing Academy\, 39 School Street\, Ashburnham\, MA 01430
+DESCRIPTION:Senior Night. League game.\nSource: worcesteracademy.org/basket
+ ball-varsity-boys
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Game starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wa-bbv-20270226-tilton-school@wa-basketball-calendar
+DTSTAMP:20261130T153900Z
+DTSTART:20270226T230000Z
+DTEND:20270227T010000Z
+SUMMARY:🏠 HOME vs. Tilton School
+LOCATION:Capozzoli Athletic Center (Blackburn Court)\, Worcester Academy\, 
+ 81 Providence St\, Worcester\, MA 01604
+DESCRIPTION:HOME GAME\nLeague game\nSource: worcesteracademy.org/basketball
+ -varsity-boys
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Game starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wa-bbv-20270227-tabor-academy@wa-basketball-calendar
+DTSTAMP:20261130T153900Z
+DTSTART:20270227T210000Z
+DTEND:20270227T230000Z
+SUMMARY:🏠 HOME vs. Tabor Academy
+LOCATION:Capozzoli Athletic Center (Blackburn Court)\, Worcester Academy\, 
+ 81 Providence St\, Worcester\, MA 01604
+DESCRIPTION:HOME GAME\nSenior Day\nSource: worcesteracademy.org/basketball-
+ varsity-boys
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Game starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wa-bbv-20270303-nepsac-class-aa-quarterfinals@wa-basketball-calendar
+DTSTAMP:20261130T153900Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:NEPSAC Class AA Quarterfinals
+DESCRIPTION:Time and location TBD (if qualified)\nSource: worcesteracademy.
+ org/basketball-varsity-boys
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wa-bbv-20270306-nepsac-class-aa-semi-finals@wa-basketball-calendar
+DTSTAMP:20261130T153900Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:NEPSAC Class AA Semi-Finals
+DESCRIPTION:Time and location TBD (if qualified)\nSource: worcesteracademy.
+ org/basketball-varsity-boys
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wa-bbv-20270307-nepsac-class-aa-championship@wa-basketball-calendar
+DTSTAMP:20261130T153900Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:NEPSAC Class AA Championship
+DESCRIPTION:Time and location TBD (if qualified)\nSource: worcesteracademy.
+ org/basketball-varsity-boys
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
